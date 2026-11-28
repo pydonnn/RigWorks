@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="hu">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="A RigWorks alkatrészkatalógusa.">
+        <title>Alkatrészek | RigWorks</title>
+        <link rel="icon" href="assets/icons/rigworks.svg" type="image/svg+xml">
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/responsive.css">
+        <script src="js/jquery.min.js" defer></script>
+        <script src="js/main.js" defer></script>
+        <script src="js/data.js" defer></script>
+        <script src="js/components.js" defer></script>
+    </head>
+    <body>
+        <a class="skip-link" href="#main">Ugrás a tartalomra</a>
+        <header class="site-header">
+            <div class="container header-inner">
+                <a class="brand" href="index.html">
+                    <img
+                        data-artwork="assets/icons/rigworks.svg"
+                        src="assets/icons/rigworks.svg"
+                        alt=""
+                        width="32"
+                        height="32"
+                    >
+                    <span>Rig<span class="accent">Works</span></span>
+                </a>
+                <nav id="site-nav" aria-label="Fő navigáció">
+                    <a href="index.html">Főoldal</a>
+                    <a href="components.html" aria-current="page">Alkatrészek</a>
+                    <a href="configurator.html">Konfigurátor</a>
+                    <a href="builds.html">Összeállítások</a>
+                    <a href="guide.html">Útmutató</a>
+                    <a href="contact.html">Ajánlatkérés</a>
+                </nav>
+                <div class="appearance-settings" role="group" aria-label="Megjelenés">
+                    <button
+                        type="button"
+                        id="theme-toggle"
+                        class="theme-toggle"
+                        aria-label="Váltás világos témára"
+                        title="Váltás világos témára"
+                    >
+                        <svg
+                            class="sun-icon"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.7"
+                            stroke-linecap="round"
+                            aria-hidden="true"
+                        >
+                            <circle cx="12" cy="12" r="4" />
+                            <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M19 5l-1.4 1.4M6.4 17.6L5 19" />
+                        </svg>
+                        <svg
+                            class="moon-icon"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.7"
+                            stroke-linejoin="round"
+                            aria-hidden="true"
+                        >
+                            <path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z" />
+                        </svg>
+                    </button>
+                    <div class="accent-options" role="group" aria-label="Kiemelőszín">
+                        <button
+                            type="button"
+                            class="accent-option"
+                            data-color="#38bdf8"
+                            aria-label="Kék"
+                            title="Kék"
+                            aria-pressed="true"
+                        ></button>
+                        <button
+                            type="button"
+                            class="accent-option"
+                            data-color="#f59e0b"
+                            aria-label="Narancs"
+                            title="Narancs"
+                            aria-pressed="false"
+                        ></button>
+                    </div>
+                </div>
+                <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">
+                    Menü <span aria-hidden="true">☰</span>
+                </button>
+            </div>
+        </header>
+        <main id="main" class="container">
+            <section class="page-intro">
+                <span class="section-label">01 / Katalógus</span>
+                <h1>Alkatrészek</h1>
+                <p class="intro-text">Találd meg amire szükséged van.</p>
+            </section>
+            <section class="catalog-layout">
+                <aside class="panel filters">
+                    <h2>Szűrés</h2>
+                    <p class="small-text">Kategóriák</p>
+                    <div class="filter-links">
+                        <a href="components.html">Összes alkatrész</a>
+                        <a href="components.html?category=cpu" data-category="cpu"><svg
+                                class="part-icon"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.4"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                aria-hidden="true">
+                                <rect x="6" y="6" width="12" height="12" rx="2"/>
+                                <path d="M9 2v4m6-4v4M9 18v4m6-4v4M2 9h4m-4 6h4m12-6h4m-4 6h4"/>
+                            </svg>Processzor</a>
+                        <a href="components.html?category=gpu" data-category="gpu"><svg
+                                class="part-icon"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.4"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                aria-hidden="true">
+                                <rect x="3" y="6" width="18" height="12" rx="2"/>
+                                <circle cx="9" cy="12" r="3"/>
+                                <circle cx="16" cy="12" r="3"/>
+                                <path d="M3 3v18m5-3v2h8v-2"/>
+                            </svg>Videókártya</a>
+                        <a href="components.html?category=motherboard" data-category="motherboard"><svg
+                                class="part-icon"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.4"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                aria-hidden="true">
+                                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                                <rect x="6" y="6" width="7" height="7"/>
+                                <path d="M16 6v8m2-8v8M6 17h12"/>
+                            </svg>Alaplap</a>
+                        <a href="components.html?category=ram" data-category="ram"><svg
+                                class="part-icon"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.4"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                aria-hidden="true">
+                                <rect x="2" y="7" width="20" height="10" rx="1"/>
+                                <path d="M6 10v4m4-4v4m4-4v4m4-4v4M5 17v3m4-3v3m6-3v3m4-3v3"/>
+                            </svg>Memória</a>
+                        <a href="components.html?category=storage" data-category="storage"><svg
+                                class="part-icon"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.4"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                aria-hidden="true">
+                                <rect x="3" y="7" width="18" height="12" rx="2"/>
+                                <path d="M3 13h18m-4 3h1m-5 0h1"/>
+                            </svg>Háttértár</a>
+                        <a href="components.html?category=psu" data-category="psu"><svg
+                                class="part-icon"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.4"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                aria-hidden="true">
+                                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                                <circle cx="9" cy="12" r="4"/>
+                                <path d="M9 8v8m-4-4h8m4-3h2m-2 6h2"/>
+                            </svg>Tápegység</a>
+                        <a href="components.html?category=case" data-category="case"><svg
+                                class="part-icon"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.4"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                aria-hidden="true">
+                                <rect x="4" y="2" width="16" height="19" rx="2" />
+                                <path d="M14 2v19M6 21v1m12-1v1M16 5h2" />
+                                <circle cx="17" cy="9" r="1.5" />
+                                <circle cx="17" cy="15" r="1.5" />
+                                <rect x="7" y="5" width="4" height="5" rx="0.5" />
+                                <path d="M6.5 14h5m-5 2h5" />
+                            </svg>Számítógépház</a>
+                        <a href="components.html?category=cooler" data-category="cooler"><svg
+                                class="part-icon"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.4"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                aria-hidden="true">
+                                <rect x="6" y="2" width="12" height="16" rx="1.5" />
+                                <path d="M6 5H3m3 4H3m3 4H3m3 4H3M18 5h3m-3 4h3m-3 4h3m-3 4h3" />
+                                <circle cx="12" cy="10" r="5" />
+                                <circle cx="12" cy="10" r="1" />
+                                <path d="M12 9c-3-1-2-4 0-4m1 5c1-3 4-2 4 0m-5 1c3 1 2 4 0 4m-1-5c-1 3-4 2-4 0M9 18v3m6-3v3M6 22h12" />
+                            </svg>Processzorhűtő</a>
+                    </div>
+                </aside>
+                <section aria-label="Alkatrészlista">
+                    <div class="catalog-controls">
+                        <div class="field">
+                            <label for="search">Keresés</label>
+                            <input id="search" type="search" placeholder="Keress név vagy gyártó alapján" disabled>
+                        </div>
+                        <div class="field">
+                            <label for="sort">Rendezés</label>
+                            <select id="sort" disabled>
+                                <option value="ascending">Legolcsóbb elöl</option>
+                                <option value="descending">Legdrágább elöl</option>
+                            </select>
+                        </div>
+                    </div>
+                    <p id="catalog-status" class="notice" role="status">Alkatrészek betöltése...</p>
+                    <div class="category-grid catalog-grid" id="product-list"></div>
+                </section>
+            </section>
+        </main>
+        <footer class="site-footer">
+            <div class="container footer-inner">
+                <div>
+                    <a class="brand small" href="index.html">
+                        <img
+                            data-artwork="assets/icons/rigworks.svg"
+                            src="assets/icons/rigworks.svg"
+                            alt=""
+                            width="25"
+                            height="25"
+                        >
+                        <span>Rig<span class="accent">Works</span></span>
+                    </a>
+                    <p>Interaktív PC konfigurátor</p>
+                </div>
+                <div class="footer-meta">
+                    <span>© 2026 RigWorks</span>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

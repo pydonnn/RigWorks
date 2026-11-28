@@ -1,0 +1,69 @@
+{
+    "schemaVersion": 1,
+    "builds": [
+        {
+            "id": "office",
+            "name": "Office",
+            "description": "Böngészéshez, tanuláshoz és a mindennapi munkához.",
+            "image": "assets/images/build-office.svg",
+            "selectedParts": {
+                "cpu": "cpu-01",
+                "gpu": null,
+                "motherboard": "motherboard-01",
+                "ram": "ram-01",
+                "storage": "storage-01",
+                "psu": "psu-01",
+                "case": "case-01",
+                "cooler": null
+            }
+        },
+        {
+            "id": "gaming",
+            "name": "1080p Gaming",
+            "description": "Full HD játékhoz, 32 GB RAM-mal és 1 TB SSD-vel.",
+            "image": "assets/images/build-gaming.svg",
+            "selectedParts": {
+                "cpu": "cpu-02",
+                "gpu": "gpu-01",
+                "motherboard": "motherboard-02",
+                "ram": "ram-02",
+                "storage": "storage-02",
+                "psu": "psu-02",
+                "case": "case-02",
+                "cooler": "cooler-01"
+            }
+        },
+        {
+            "id": "performance",
+            "name": "1440p Gaming",
+            "description": "1440p játékhoz, magas grafikai beállításokkal, X3D processzorral és 16 GB VRAM-mal.",
+            "image": "assets/images/build-performance.svg",
+            "selectedParts": {
+                "cpu": "cpu-03",
+                "gpu": "gpu-04",
+                "motherboard": "motherboard-03",
+                "ram": "ram-03",
+                "storage": "storage-03",
+                "psu": "psu-04",
+                "case": "case-03",
+                "cooler": "cooler-03"
+            }
+        },
+        {
+            "id": "workstation",
+            "name": "Workstation",
+            "description": "3D-modellezéshez és rendereléshez, 12 processzormaggal, 64 GB RAM-mal és 16 GB VRAM-mal.",
+            "image": "assets/images/build-workstation.svg",
+            "selectedParts": {
+                "cpu": "cpu-04",
+                "gpu": "gpu-02",
+                "motherboard": "motherboard-04",
+                "ram": "ram-04",
+                "storage": "storage-04",
+                "psu": "psu-03",
+                "case": "case-04",
+                "cooler": "cooler-02"
+            }
+        }
+    ]
+}

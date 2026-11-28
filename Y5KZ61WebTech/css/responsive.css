@@ -1,0 +1,175 @@
+@media (max-width:1199px) {
+    .category-grid, .build-grid, .catalog-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+    }
+
+    .home-intro {
+        min-height: 400px;
+        gap: 1.5rem;
+    }
+
+    .container {
+        width: calc(100% - 48px);
+    }
+}
+
+@media (max-width:1100px) {
+    .header-inner {
+        flex-wrap: wrap;
+        gap: .65rem;
+        min-height: 66px;
+        padding: .8rem 0;
+    }
+
+    .appearance-settings {
+        margin-left: auto;
+    }
+
+    .menu-toggle {
+        display: inline-flex;
+        gap: .6rem;
+        align-items: center;
+    }
+
+    #site-nav {
+        display: none;
+        order: 1;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        gap: 0;
+        padding-top: .8rem;
+    }
+
+    #site-nav.is-open {
+        display: flex;
+    }
+
+    #site-nav a {
+        padding: .65rem .3rem;
+    }
+
+    .configurator-layout, .guide-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .summary {
+        position: static;
+    }
+
+    .catalog-layout {
+        grid-template-columns: 180px minmax(0,1fr);
+    }
+
+    .filters {
+        padding: 1rem;
+    }
+}
+
+@media (max-width:767px) {
+    .container {
+        width: calc(100% - 32px);
+    }
+
+    .home-intro {
+        grid-template-columns: 1fr;
+        gap: .8rem;
+        padding: 2.4rem 0 1.5rem;
+        min-height: 0;
+    }
+
+    .home-pc-image {
+        max-height: 270px;
+    }
+
+    .home-intro h1 {
+        font-size: clamp(2.45rem,9vw,3.4rem);
+    }
+
+    .category-grid, .catalog-grid, .build-grid, .catalog-layout, .catalog-controls, .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .filter-links {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .filter-links a {
+        border: 1px solid var(--border);
+    }
+
+    .filters .small-text {
+        display: none;
+    }
+
+    .section {
+        margin-top: 2.4rem;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .builds-prompt, .footer-inner {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .footer-meta {
+        text-align: left;
+    }
+
+    .panel {
+        padding: 1.1rem;
+    }
+
+    .page-intro {
+        padding: 2rem 0 1.5rem;
+    }
+
+    .part-row {
+        grid-template-columns: 26px minmax(0,1fr);
+        gap: .5rem;
+    }
+
+    .part-row .part-icon {
+        width: 24px;
+        height: 24px;
+    }
+
+    .part-price {
+        grid-column: 2;
+        text-align: left;
+    }
+
+    .site-footer {
+        margin-top: 3rem;
+    }
+
+    .actions .button {
+        flex: 1 1 auto;
+    }
+}
+
+@media (max-width: 420px) {
+    .header-inner {
+        column-gap: .6rem;
+    }
+
+    .appearance-settings {
+        order: 1;
+        width: 100%;
+        justify-content: flex-end;
+    }
+
+    .menu-toggle {
+        margin-left: auto;
+    }
+
+    #site-nav {
+        order: 2;
+    }
+}

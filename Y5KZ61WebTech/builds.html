@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="hu">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Négy különböző felhasználási célra tervezett összeállítás.">
+        <title>Összeállítások | RigWorks</title>
+        <link rel="icon" href="assets/icons/rigworks.svg" type="image/svg+xml">
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/responsive.css">
+        <script src="js/jquery.min.js" defer></script>
+        <script src="js/main.js" defer></script>
+        <script src="js/data.js" defer></script>
+        <script src="js/configuration.js" defer></script>
+        <script src="js/builds.js" defer></script>
+    </head>
+    <body>
+        <a class="skip-link" href="#main">Ugrás a tartalomra</a>
+        <header class="site-header">
+            <div class="container header-inner">
+                <a class="brand" href="index.html">
+                    <img
+                        data-artwork="assets/icons/rigworks.svg"
+                        src="assets/icons/rigworks.svg"
+                        alt=""
+                        width="32"
+                        height="32"
+                    >
+                    <span>Rig<span class="accent">Works</span></span>
+                </a>
+                <nav id="site-nav" aria-label="Fő navigáció">
+                    <a href="index.html">Főoldal</a>
+                    <a href="components.html">Alkatrészek</a>
+                    <a href="configurator.html">Konfigurátor</a>
+                    <a href="builds.html" aria-current="page">Összeállítások</a>
+                    <a href="guide.html">Útmutató</a>
+                    <a href="contact.html">Ajánlatkérés</a>
+                </nav>
+                <div class="appearance-settings" role="group" aria-label="Megjelenés">
+                    <button
+                        type="button"
+                        id="theme-toggle"
+                        class="theme-toggle"
+                        aria-label="Váltás világos témára"
+                        title="Váltás világos témára"
+                    >
+                        <svg
+                            class="sun-icon"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.7"
+                            stroke-linecap="round"
+                            aria-hidden="true"
+                        >
+                            <circle cx="12" cy="12" r="4" />
+                            <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M19 5l-1.4 1.4M6.4 17.6L5 19" />
+                        </svg>
+                        <svg
+                            class="moon-icon"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.7"
+                            stroke-linejoin="round"
+                            aria-hidden="true"
+                        >
+                            <path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z" />
+                        </svg>
+                    </button>
+                    <div class="accent-options" role="group" aria-label="Kiemelőszín">
+                        <button
+                            type="button"
+                            class="accent-option"
+                            data-color="#38bdf8"
+                            aria-label="Kék"
+                            title="Kék"
+                            aria-pressed="true"
+                        ></button>
+                        <button
+                            type="button"
+                            class="accent-option"
+                            data-color="#f59e0b"
+                            aria-label="Narancs"
+                            title="Narancs"
+                            aria-pressed="false"
+                        ></button>
+                    </div>
+                </div>
+                <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">
+                    Menü <span aria-hidden="true">☰</span>
+                </button>
+            </div>
+        </header>
+        <main id="main" class="container">
+            <section class="page-intro">
+                <span class="section-label">03 / Összeállítások</span>
+                <h1>Melyik PC illik hozzád?</h1>
+                <p class="intro-text">Négy gép, négy különböző cél. Válaszd ki a neked valót és szabd testre!</p>
+            </section>
+            <div class="artwork-settings">
+                <label for="artwork-color">RGB világítás</label>
+                <input type="color" id="artwork-color" value="#38bdf8">
+                <button type="button" id="artwork-reset" class="artwork-reset">Alapértelmezett</button>
+                <span id="artwork-status" class="small-text" role="status"></span>
+            </div>
+            <p id="build-status" class="notice" role="status">Összeállítások betöltése...</p>
+            <section id="build-list" class="build-grid" aria-label="Ajánlott összeállítások"></section>
+            <section class="section">
+                <h2>Összehasonlítás</h2>
+                <div class="table-container" tabindex="0" aria-label="Görgethető összehasonlító táblázat">
+                    <table id="build-comparison">
+                        <caption>Alkatrészek és becsült árak</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Szempont</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer">
+            <div class="container footer-inner">
+                <div>
+                    <a class="brand small" href="index.html">
+                        <img
+                            data-artwork="assets/icons/rigworks.svg"
+                            src="assets/icons/rigworks.svg"
+                            alt=""
+                            width="25"
+                            height="25"
+                        >
+                        <span>Rig<span class="accent">Works</span></span>
+                    </a>
+                    <p>Interaktív PC konfigurátor</p>
+                </div>
+                <div class="footer-meta">
+                    <span>© 2026 RigWorks</span>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

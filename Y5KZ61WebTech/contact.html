@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="hu">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Szimulált, oktatási célú ajánlatkérő űrlap.">
+        <title>Ajánlatkérés | RigWorks</title>
+        <link rel="icon" href="assets/icons/rigworks.svg" type="image/svg+xml">
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/responsive.css">
+        <style>
+            #quote-form .field-error {
+                min-height: 1em;
+            }
+        </style>
+        <script src="js/jquery.min.js" defer></script>
+        <script src="js/main.js" defer></script>
+        <script src="js/data.js" defer></script>
+        <script src="js/configuration.js" defer></script>
+        <script src="js/quote-preview.js" defer></script>
+        <script src="js/quote.js" defer></script>
+    </head>
+    <body>
+        <a class="skip-link" href="#main">Ugrás a tartalomra</a>
+        <header class="site-header">
+            <div class="container header-inner">
+                <a class="brand" href="index.html">
+                    <img
+                        data-artwork="assets/icons/rigworks.svg"
+                        src="assets/icons/rigworks.svg"
+                        alt=""
+                        width="32"
+                        height="32"
+                    >
+                    <span>Rig<span class="accent">Works</span></span>
+                </a>
+                <nav id="site-nav" aria-label="Fő navigáció">
+                    <a href="index.html">Főoldal</a>
+                    <a href="components.html">Alkatrészek</a>
+                    <a href="configurator.html">Konfigurátor</a>
+                    <a href="builds.html">Összeállítások</a>
+                    <a href="guide.html">Útmutató</a>
+                    <a href="contact.html" aria-current="page">Ajánlatkérés</a>
+                </nav>
+                <div class="appearance-settings" role="group" aria-label="Megjelenés">
+                    <button
+                        type="button"
+                        id="theme-toggle"
+                        class="theme-toggle"
+                        aria-label="Váltás világos témára"
+                        title="Váltás világos témára"
+                    >
+                        <svg
+                            class="sun-icon"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.7"
+                            stroke-linecap="round"
+                            aria-hidden="true"
+                        >
+                            <circle cx="12" cy="12" r="4" />
+                            <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M19 5l-1.4 1.4M6.4 17.6L5 19" />
+                        </svg>
+                        <svg
+                            class="moon-icon"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.7"
+                            stroke-linejoin="round"
+                            aria-hidden="true"
+                        >
+                            <path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z" />
+                        </svg>
+                    </button>
+                    <div class="accent-options" role="group" aria-label="Kiemelőszín">
+                        <button
+                            type="button"
+                            class="accent-option"
+                            data-color="#38bdf8"
+                            aria-label="Kék"
+                            title="Kék"
+                            aria-pressed="true"
+                        ></button>
+                        <button
+                            type="button"
+                            class="accent-option"
+                            data-color="#f59e0b"
+                            aria-label="Narancs"
+                            title="Narancs"
+                            aria-pressed="false"
+                        ></button>
+                    </div>
+                </div>
+                <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">
+                    Menü <span aria-hidden="true">☰</span>
+                </button>
+            </div>
+        </header>
+        <main id="main" class="container">
+            <section class="page-intro">
+                <span class="section-label">05 / Ajánlatkérés</span>
+                <h1>Kérj egyedi ajánlatot</h1>
+                <p class="intro-text">Milyen gépet szeretnél?</p>
+            </section>
+            <p class="notice">Próbaűrlap, az adataidat nem küldjük el és nem tároljuk.</p>
+            <div class="configurator-layout">
+                <section class="panel">
+                    <h2>Kapcsolattartási adatok</h2>
+                    <form id="quote-form" novalidate>
+                        <div class="form-grid">
+                            <div class="field">
+                                <label for="name">Teljes név *</label>
+                                <input
+                                    id="name"
+                                    name="name"
+                                    type="text"
+                                    autocomplete="name"
+                                    required
+                                    maxlength="100"
+                                    aria-describedby="name-error"
+                                >
+                                <span class="field-error" aria-live="polite" id="name-error"></span>
+                            </div>
+                            <div class="field">
+                                <label for="email">E-mail-cím *</label>
+                                <input
+                                    id="email"
+                                    name="email"
+                                    type="email"
+                                    autocomplete="email"
+                                    required
+                                    aria-describedby="email-error"
+                                >
+                                <span class="field-error" aria-live="polite" id="email-error"></span>
+                            </div>
+                            <div class="field full">
+                                <label for="brand">Van kedvenc gyártód?</label>
+                                <input id="brand" name="brand" list="brands">
+                                <datalist id="brands">
+                                    <option value="AMD"></option>
+                                    <option value="Intel"></option>
+                                    <option value="ASUS"></option>
+                                    <option value="MSI"></option>
+                                    <option value="Gigabyte"></option>
+                                    <option value="NVIDIA"></option>
+                                </datalist>
+                            </div>
+                            <fieldset class="full" id="purpose-field" aria-describedby="purpose-error">
+                                <legend>Mire használod majd a géped? *</legend>
+                                <div class="choices">
+                                    <label><input type="radio" name="purpose" value="office" required> Office</label>
+                                    <label><input type="radio" name="purpose" value="gaming"> Gaming</label>
+                                    <label><input type="radio" name="purpose" value="workstation"> Workstation</label>
+                                    <label><input type="radio" name="purpose" value="other"> Egyéb</label>
+                                </div>
+                                <span class="field-error" aria-live="polite" id="purpose-error"></span>
+                            </fieldset>
+                            <fieldset class="full">
+                                <legend>További szolgáltatások</legend>
+                                <div class="choices vertical">
+                                    <label><input type="checkbox" name="services" value="assembly"> Összeszerelés</label>
+                                    <label><input type="checkbox" name="services" value="os"> Operációs rendszer telepítése</label>
+                                    <label><input type="checkbox" name="services" value="testing"> Teljesítménytesztelés</label>
+                                </div>
+                            </fieldset>
+                            <div class="field full">
+                                <label for="date">Mikor tudnád átvenni? *</label>
+                                <input id="date" name="date" type="date" required aria-describedby="date-error">
+                                <span class="field-error" aria-live="polite" id="date-error"></span>
+                            </div>
+                            <div class="field full">
+                                <label for="notes">Egyedi igények</label>
+                                <textarea
+                                    id="notes"
+                                    name="notes"
+                                    rows="5"
+                                    maxlength="1000"
+                                    placeholder="Van még valami, amire figyeljünk?"></textarea>
+                            </div>
+                        </div>
+                        <div class="actions">
+                            <button
+                                class="button primary"
+                                id="submit-quote"
+                                type="submit"
+                                disabled
+                            >Ajánlatkérés elküldése</button>
+                            <button class="button secondary" type="reset">Űrlap törlése</button>
+                        </div>
+                        <p id="quote-result" class="quote-result" role="status" hidden></p>
+                    </form>
+                </section>
+                <aside class="panel summary">
+                    <h2>Összeállításod</h2>
+                    <div id="quote-summary" aria-live="polite">Még nem választottál összeállítást.</div>
+                    <a class="button secondary" href="configurator.html">Konfigurátor megnyitása</a>
+                </aside>
+            </div>
+        </main>
+        <footer class="site-footer">
+            <div class="container footer-inner">
+                <div>
+                    <a class="brand small" href="index.html">
+                        <img
+                            data-artwork="assets/icons/rigworks.svg"
+                            src="assets/icons/rigworks.svg"
+                            alt=""
+                            width="25"
+                            height="25"
+                        >
+                        <span>Rig<span class="accent">Works</span></span>
+                    </a>
+                    <p>Interaktív PC konfigurátor</p>
+                </div>
+                <div class="footer-meta">
+                    <span>© 2026 RigWorks</span>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

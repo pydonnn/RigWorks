@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 520">
+    <defs>
+        <pattern id="frontMesh" width="5" height="5" patternUnits="userSpaceOnUse">
+            <path d="M0 0H5V5" fill="none" stroke="#0b1219" stroke-width="1.6" opacity=".8"/>
+            <circle cx="2.5" cy="2.5" r=".6" fill="#7f95a4" opacity=".35"/>
+        </pattern>
+        <pattern id="topMesh" width="5" height="5" patternUnits="userSpaceOnUse">
+            <circle cx="2.5" cy="2.5" r="1" fill="#798b99" opacity=".6"/>
+        </pattern>
+        <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+            <stop stop-color="#acd9ee" stop-opacity=".09"/>
+            <stop offset=".55" stop-color="#101b24" stop-opacity=".03"/>
+            <stop offset="1" stop-color="#acd9ee" stop-opacity=".08"/>
+        </linearGradient>
+    </defs>
+    <ellipse cx="300.0" cy="395.1" rx="155.0" ry="25" fill="#03070b" opacity=".65"/>
+    <polygon points="262.11,364.16 286.51,359.87 286.51,346.46 262.11,350.75" fill="#141d25" stroke="#465867" stroke-width="1.2" stroke-linejoin="round"/>
+    <polygon points="262.11,364.16 240.93,358.06 240.93,344.65 262.11,350.75" fill="#0e151b" stroke="#465867" stroke-width="1.2" stroke-linejoin="round"/>
+    <polygon points="262.11,350.75 286.51,346.46 265.33,340.37 240.93,344.65" fill="#38454e" stroke="#465867" stroke-width="1.2" stroke-linejoin="round"/>
+    <polygon points="407.18,405.93 431.58,401.64 431.58,388.23 407.18,392.52" fill="#141d25" stroke="#465867" stroke-width="1.2" stroke-linejoin="round"/>
+    <polygon points="407.18,405.93 386.01,399.83 386.01,386.42 407.18,392.52" fill="#0e151b" stroke="#465867" stroke-width="1.2" stroke-linejoin="round"/>
+    <polygon points="407.18,392.52 431.58,388.23 410.40,382.14 386.01,386.42" fill="#38454e" stroke="#465867" stroke-width="1.2" stroke-linejoin="round"/>
+    <polygon points="189.60,376.90 213.99,372.62 213.99,359.21 189.60,363.50" fill="#141d25" stroke="#465867" stroke-width="1.2" stroke-linejoin="round"/>
+    <polygon points="189.60,376.90 168.42,370.81 168.42,357.40 189.60,363.50" fill="#0e151b" stroke="#465867" stroke-width="1.2" stroke-linejoin="round"/>
+    <polygon points="189.60,363.50 213.99,359.21 192.82,353.11 168.42,357.40" fill="#38454e" stroke="#465867" stroke-width="1.2" stroke-linejoin="round"/>
+    <polygon points="334.67,418.67 359.07,414.39 359.07,400.98 334.67,405.27" fill="#141d25" stroke="#465867" stroke-width="1.2" stroke-linejoin="round"/>
+    <polygon points="334.67,418.67 313.49,412.58 313.49,399.17 334.67,405.27" fill="#0e151b" stroke="#465867" stroke-width="1.2" stroke-linejoin="round"/>
+    <polygon points="334.67,405.27 359.07,400.98 337.89,394.88 313.49,399.17" fill="#38454e" stroke="#465867" stroke-width="1.2" stroke-linejoin="round"/>
+    <polygon points="333.36,409.92 451.95,389.07 451.95,108.36 333.36,129.20" fill="#28343e" stroke="#52636f" stroke-width="1.2" stroke-linejoin="round"/>
+    <polygon points="333.36,409.92 148.05,356.56 148.05,75.84 333.36,129.20" fill="#28343e" stroke="#52636f" stroke-width="1.2" stroke-linejoin="round"/>
+    <polygon points="333.36,129.20 451.95,108.36 266.64,55.00 148.05,75.84" fill="#34424d" stroke="#52636f" stroke-width="1.2" stroke-linejoin="round"/>
+    <g transform="matrix(0.67769 -0.11910 -0.52947 -0.15245 333.35924 129.19972)">
+        <rect x="16" y="65" width="143" height="255" rx="5" fill="#19242d" stroke="#61717e" stroke-width="1.5"/>
+        <rect x="22" y="72" width="131" height="241" rx="3" fill="url(#topMesh)" stroke="none" stroke-width="1"/>
+        <path d="M 28 78 V 313" fill="none" stroke="#45545e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 40 78 V 313" fill="none" stroke="#45545e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 52 78 V 313" fill="none" stroke="#45545e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 64 78 V 313" fill="none" stroke="#45545e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 76 78 V 313" fill="none" stroke="#45545e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 88 78 V 313" fill="none" stroke="#45545e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 100 78 V 313" fill="none" stroke="#45545e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 112 78 V 313" fill="none" stroke="#45545e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 124 78 V 313" fill="none" stroke="#45545e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 136 78 V 313" fill="none" stroke="#45545e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 148 78 V 313" fill="none" stroke="#45545e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="24" y="19" width="21" height="8" rx="1" fill="#0a1117" stroke="#637582" stroke-width="1"/>
+        <rect x="51" y="19" width="21" height="8" rx="1" fill="#0a1117" stroke="#637582" stroke-width="1"/>
+        <rect x="80" y="20" width="14" height="6" rx="2" fill="#101a22" stroke="#637582" stroke-width="1"/>
+        <circle cx="144" cy="23" r="8" fill="#16232c" stroke="#38BDF8" stroke-width="1.8"/>
+    </g>
+    <g transform="matrix(0.52947 0.15245 0.00000 0.83796 148.04514 75.84330)">
+        <rect x="9" y="9" width="332" height="317" rx="3" fill="#28343e" stroke="#52636f" stroke-width="1.4"/>
+        <rect x="22" y="22" width="306" height="291" rx="2" fill="#28343e" stroke="#45535e" stroke-width="1"/>
+        <path d="M 22 287 H 328" fill="none" stroke="#697782" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="17" cy="17" r="2" fill="#81919e" stroke="none" stroke-width="1"/>
+        <circle cx="17" cy="318" r="2" fill="#81919e" stroke="none" stroke-width="1"/>
+        <circle cx="333" cy="17" r="2" fill="#81919e" stroke="none" stroke-width="1"/>
+        <circle cx="333" cy="318" r="2" fill="#81919e" stroke="none" stroke-width="1"/>
+    </g>
+    <g transform="matrix(0.67769 -0.11910 0.00000 0.83796 333.35924 129.19972)">
+        <rect x="9" y="9" width="157" height="317" rx="3" fill="#111a22" stroke="#52636f" stroke-width="1.4"/>
+        <rect x="23" y="20" width="129" height="295" rx="3" fill="#28343e" stroke="#52626f" stroke-width="1"/>
+        <rect x="13" y="25" width="6" height="285" rx="0" fill="url(#topMesh)" stroke="none" stroke-width="1"/>
+        <rect x="156" y="25" width="6" height="285" rx="0" fill="url(#topMesh)" stroke="none" stroke-width="1"/>
+        <path d="M 72.5 296 h30" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M 148.05,75.84 L 333.36,129.20 L 451.95,108.36" fill="none" stroke="#52636f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 148.05,356.56 L 333.36,409.92 L 451.95,389.07" fill="none" stroke="#52636f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

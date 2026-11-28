@@ -1,0 +1,531 @@
+{
+    "schemaVersion": 1,
+    "currency": "HUF",
+    "priceType": "reference",
+    "categories": [
+        {
+            "id": "cpu",
+            "name": "Processzor",
+            "products": [
+                {
+                    "id": "cpu-01",
+                    "name": "Intel Core i3-12100",
+                    "manufacturer": "Intel",
+                    "price": 42690,
+                    "specifications": {
+                        "socket": "LGA1700",
+                        "cores": 4,
+                        "threads": 8,
+                        "boostGHz": 4.3,
+                        "integratedGraphics": "Intel UHD Graphics 730",
+                        "includedCooler": "Intel Laminar RM1",
+                        "model": "BX8071512100"
+                    },
+                    "source": "https://www.intel.com/content/www/us/en/products/sku/134584/intel-core-i312100-processor-12m-cache-up-to-4-30-ghz/specifications.html",
+                    "priceSource": "https://www.arukereso.hu/processzor-c3139/intel/core-i3-12100-4-core-3-3ghz-lga1700-box-bx8071512100-p755553591/"
+                },
+                {
+                    "id": "cpu-02",
+                    "name": "Intel Core i5-12400F",
+                    "manufacturer": "Intel",
+                    "price": 49399,
+                    "specifications": {
+                        "socket": "LGA1700",
+                        "cores": 6,
+                        "threads": 12,
+                        "boostGHz": 4.4,
+                        "integratedGraphics": "Nincs",
+                        "includedCooler": "Intel Laminar RM1",
+                        "model": "BX8071512400F"
+                    },
+                    "source": "https://www.intel.com/content/www/us/en/products/sku/134587/intel-core-i512400f-processor-18m-cache-up-to-4-40-ghz/specifications.html",
+                    "priceSource": "https://www.arukereso.hu/processzor-c3139/intel/core-i5-12400f-6-core-2-5ghz-lga1700-box-bx8071512400f-p755226858/"
+                },
+                {
+                    "id": "cpu-03",
+                    "name": "AMD Ryzen 7 7800X3D",
+                    "manufacturer": "AMD",
+                    "price": 120853,
+                    "specifications": {
+                        "socket": "AM5",
+                        "cores": 8,
+                        "threads": 16,
+                        "boostGHz": 5.0,
+                        "integratedGraphics": "AMD Radeon Graphics",
+                        "includedCooler": null,
+                        "model": "100-100000910WOF"
+                    },
+                    "source": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-7-7800X3d.html",
+                    "priceSource": "https://www.arukereso.hu/processzor-c3139/amd/ryzen-7-7800x3d-8-core-4-2ghz-am5-box-100-100000910wof-p948235329/"
+                },
+                {
+                    "id": "cpu-04",
+                    "name": "AMD Ryzen 9 7900",
+                    "manufacturer": "AMD",
+                    "price": 125385,
+                    "specifications": {
+                        "socket": "AM5",
+                        "cores": 12,
+                        "threads": 24,
+                        "boostGHz": 5.4,
+                        "integratedGraphics": "AMD Radeon Graphics",
+                        "includedCooler": "AMD Wraith Prism",
+                        "model": "100-100000590BOX"
+                    },
+                    "source": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-9-7900.html",
+                    "priceSource": "https://www.arukereso.hu/processzor-c3139/amd/ryzen-9-7900-12-core-3-7ghz-am5-box-100-100000590box-p910142451/"
+                }
+            ]
+        },
+        {
+            "id": "gpu",
+            "name": "Videókártya",
+            "products": [
+                {
+                    "id": "gpu-01",
+                    "name": "MSI GeForce RTX 5060 VENTUS 2X OC 8 GB",
+                    "manufacturer": "MSI",
+                    "price": 186200,
+                    "specifications": {
+                        "vramGB": 8,
+                        "memoryType": "GDDR7",
+                        "lengthMm": 197,
+                        "recommendedPsuW": 550
+                    },
+                    "source": "https://www.msi.com/Graphics-Card/GeForce-RTX-5060-8G-VENTUS-2X-OC/Specification",
+                    "priceSource": "https://www.arukereso.hu/videokartya-c3142/msi/geforce-rtx-5060-ventus-2x-oc-8gb-gddr7-128bit-g5060-8v2c-p1200121384/"
+                },
+                {
+                    "id": "gpu-02",
+                    "name": "MSI GeForce RTX 5070 Ti VENTUS 3X OC 16 GB",
+                    "manufacturer": "MSI",
+                    "price": 564100,
+                    "specifications": {
+                        "vramGB": 16,
+                        "memoryType": "GDDR7",
+                        "lengthMm": 303,
+                        "recommendedPsuW": 750
+                    },
+                    "source": "https://www.msi.com/Graphics-Card/GeForce-RTX-5070-Ti-16G-VENTUS-3X-OC/Specification",
+                    "priceSource": "https://www.arukereso.hu/videokartya-c3142/msi/geforce-rtx-5070-ti-ventus-3x-oc-16gb-gddr7-256bit-p1178125444/"
+                },
+                {
+                    "id": "gpu-03",
+                    "name": "ASUS Dual GeForce RTX 5060 Ti OC 16 GB",
+                    "manufacturer": "ASUS",
+                    "price": 299999,
+                    "specifications": {
+                        "vramGB": 16,
+                        "memoryType": "GDDR7",
+                        "lengthMm": 229,
+                        "recommendedPsuW": 550
+                    },
+                    "source": "https://www.asus.com/hu/motherboards-components/graphics-cards/dual/dual-rtx5060ti-o16g/techspec/",
+                    "priceSource": "https://www.arukereso.hu/videokartya-c3142/asus/geforce-rtx-5060-ti-dual-oc-16gb-gddr7-128bit-dual-rtx5060ti-o16g-90yv0mh0-m0na00-p1192027489/"
+                },
+                {
+                    "id": "gpu-04",
+                    "name": "SAPPHIRE PULSE Radeon RX 9070 XT 16 GB",
+                    "manufacturer": "SAPPHIRE",
+                    "price": 388140,
+                    "specifications": {
+                        "vramGB": 16,
+                        "memoryType": "GDDR6",
+                        "lengthMm": 320,
+                        "recommendedPsuW": 750
+                    },
+                    "source": "https://www.sapphiretech.com/en/consumer/pulse-radeon-rx-9070-xt-16g-gddr6",
+                    "priceSource": "https://www.arukereso.hu/videokartya-c3142/sapphire/radeon-rx-9070-xt-pulse-16gb-gddr6-256bit-11348-03-20g-p1182783748/"
+                }
+            ]
+        },
+        {
+            "id": "motherboard",
+            "name": "Alaplap",
+            "products": [
+                {
+                    "id": "motherboard-01",
+                    "name": "MSI PRO H610M-E DDR4",
+                    "manufacturer": "MSI",
+                    "price": 23390,
+                    "specifications": {
+                        "socket": "LGA1700",
+                        "chipset": "H610",
+                        "memoryType": "DDR4",
+                        "formFactor": "microATX"
+                    },
+                    "source": "https://www.msi.com/Motherboard/PRO-H610M-E-DDR4/Specification",
+                    "priceSource": "https://www.arukereso.hu/alaplap-c3128/msi/pro-h610m-e-ddr4-p923286162/"
+                },
+                {
+                    "id": "motherboard-02",
+                    "name": "MSI PRO B760M-P DDR4",
+                    "manufacturer": "MSI",
+                    "price": 35223,
+                    "specifications": {
+                        "socket": "LGA1700",
+                        "chipset": "B760",
+                        "memoryType": "DDR4",
+                        "formFactor": "microATX"
+                    },
+                    "source": "https://www.msi.com/Motherboard/PRO-B760M-P-DDR4/Specification",
+                    "priceSource": "https://www.arukereso.hu/alaplap-c3128/msi/pro-b760m-p-ddr4-p908931549/"
+                },
+                {
+                    "id": "motherboard-03",
+                    "name": "ASRock B650 Pro RS",
+                    "manufacturer": "ASRock",
+                    "price": 50490,
+                    "specifications": {
+                        "socket": "AM5",
+                        "chipset": "B650",
+                        "memoryType": "DDR5",
+                        "formFactor": "ATX"
+                    },
+                    "source": "https://www.asrock.com/MB/AMD/B650%20Pro%20RS/index.asp",
+                    "priceSource": "https://www.arukereso.hu/alaplap-c3128/asrock/b650-pro-rs-p871262973/"
+                },
+                {
+                    "id": "motherboard-04",
+                    "name": "MSI B850 GAMING PLUS WIFI",
+                    "manufacturer": "MSI",
+                    "price": 75990,
+                    "specifications": {
+                        "socket": "AM5",
+                        "chipset": "B850",
+                        "memoryType": "DDR5",
+                        "formFactor": "ATX"
+                    },
+                    "source": "https://www.msi.com/Motherboard/B850-GAMING-PLUS-WIFI/Specification",
+                    "priceSource": "https://www.arukereso.hu/alaplap-c3128/msi/b850-gaming-plus-wifi-p1169266279/"
+                }
+            ]
+        },
+        {
+            "id": "ram",
+            "name": "Memória",
+            "products": [
+                {
+                    "id": "ram-01",
+                    "name": "Kingston FURY Beast 16 GB DDR4-3200",
+                    "manufacturer": "Kingston",
+                    "price": 63990,
+                    "specifications": {
+                        "model": "KF432C16BBK2/16",
+                        "memoryType": "DDR4",
+                        "capacityGB": 16,
+                        "modules": 2,
+                        "speedMTs": 3200
+                    },
+                    "source": "https://www.kingston.com/en/memory/search?partid=KF432C16BBK2%2F16",
+                    "priceSource": "https://www.arukereso.hu/memoria-modul-c3577/kingston/fury-beast-16gb-2x8gb-ddr4-3200mhz-kf432c16bbk2-16-p686674797/"
+                },
+                {
+                    "id": "ram-02",
+                    "name": "G.SKILL Aegis 32 GB DDR4-3200",
+                    "manufacturer": "G.SKILL",
+                    "price": 95990,
+                    "specifications": {
+                        "model": "F4-3200C16D-32GIS",
+                        "memoryType": "DDR4",
+                        "capacityGB": 32,
+                        "modules": 2,
+                        "speedMTs": 3200
+                    },
+                    "source": "https://www.gskill.com/specification/165/185/1567584227/F4-3200C16D-32GIS-Specification",
+                    "priceSource": "https://www.arukereso.hu/memoria-modul-c3577/g-skill/aegis-32gb-2x16gb-ddr4-3200mhz-f4-3200c16d-32gis-p505099309/"
+                },
+                {
+                    "id": "ram-03",
+                    "name": "Kingston FURY Beast 32 GB DDR5-6000 CL36",
+                    "manufacturer": "Kingston",
+                    "price": 247490,
+                    "specifications": {
+                        "model": "KF560C36BBE2K2-32",
+                        "memoryType": "DDR5",
+                        "capacityGB": 32,
+                        "modules": 2,
+                        "speedMTs": 6000
+                    },
+                    "source": "https://www.kingston.com/unitedkingdom/en/memory/search?partId=KF560C36BBE2K2-32",
+                    "priceSource": "https://www.arukereso.hu/memoria-modul-c3577/kingston/fury-beast-32gb-2x16gb-ddr5-6000mhz-kf560c36bbe2k2-32-p1117110424/"
+                },
+                {
+                    "id": "ram-04",
+                    "name": "Kingston FURY Beast 64 GB DDR5-6000 CL36",
+                    "manufacturer": "Kingston",
+                    "price": 499990,
+                    "specifications": {
+                        "model": "KF560C36BBEK2-64",
+                        "memoryType": "DDR5",
+                        "capacityGB": 64,
+                        "modules": 2,
+                        "speedMTs": 6000
+                    },
+                    "source": "https://www.kingston.com/unitedkingdom/en/memory/search?partid=KF560C36BBEK2-64",
+                    "priceSource": "https://www.arukereso.hu/memoria-modul-c3577/kingston/fury-beast-64gb-2x32gb-ddr5-6000mhz-kf560c36bbek2-64-p912129993/"
+                }
+            ]
+        },
+        {
+            "id": "storage",
+            "name": "Háttértár",
+            "products": [
+                {
+                    "id": "storage-01",
+                    "name": "Kingston NV3 500 GB",
+                    "manufacturer": "Kingston",
+                    "price": 31990,
+                    "specifications": {
+                        "capacityGB": 500,
+                        "interface": "PCIe 4.0 x4 / NVMe",
+                        "formFactor": "M.2 2280"
+                    },
+                    "source": "https://www.kingston.com/en/memory/search?partid=SNV3S%2F500G",
+                    "priceSource": "https://belso-ssd-meghajto.arukereso.hu/kingston/nv3-500gb-snv3s-500g-p1113649231/"
+                },
+                {
+                    "id": "storage-02",
+                    "name": "Kingston NV3 1 TB",
+                    "manufacturer": "Kingston",
+                    "price": 53700,
+                    "specifications": {
+                        "capacityGB": 1000,
+                        "interface": "PCIe 4.0 x4 / NVMe",
+                        "formFactor": "M.2 2280"
+                    },
+                    "source": "https://www.kingston.com/en/ssd/nv3-nvme-pcie-ssd",
+                    "priceSource": "https://belso-ssd-meghajto.arukereso.hu/kingston/nv3-1tb-snv3s-1000g-p1113649237/"
+                },
+                {
+                    "id": "storage-03",
+                    "name": "Samsung 990 EVO Plus 2 TB",
+                    "manufacturer": "Samsung",
+                    "price": 127990,
+                    "specifications": {
+                        "capacityGB": 2000,
+                        "interface": "PCIe 4.0 x4 / 5.0 x2 NVMe",
+                        "formFactor": "M.2 2280"
+                    },
+                    "source": "https://www.samsung.com/hu/memory-storage/nvme-ssd/990-evo-plus-2tb-nvme-pcie-gen-4-mz-v9s2t0bw/",
+                    "priceSource": "https://belso-ssd-meghajto.arukereso.hu/samsung/990-evo-plus-2tb-mz-v9s2t0bw-p1138273609/"
+                },
+                {
+                    "id": "storage-04",
+                    "name": "Kingston KC3000 2 TB",
+                    "manufacturer": "Kingston",
+                    "price": 146000,
+                    "specifications": {
+                        "model": "SKC3000D/2048G",
+                        "capacityGB": 2048,
+                        "interface": "PCIe 4.0 x4 / NVMe",
+                        "formFactor": "M.2 2280"
+                    },
+                    "source": "https://www.kingston.com/en/ssd/kc3000-nvme-m2-solid-state-drive",
+                    "priceSource": "https://belso-ssd-meghajto.arukereso.hu/kingston/kc3000-2tb-m-2-pcie-nvme-skc3000d-2048g-p728740752/"
+                }
+            ]
+        },
+        {
+            "id": "psu",
+            "name": "Tápegység",
+            "products": [
+                {
+                    "id": "psu-01",
+                    "name": "Corsair CX550",
+                    "manufacturer": "Corsair",
+                    "price": 21140,
+                    "specifications": {
+                        "powerW": 550,
+                        "formFactor": "ATX",
+                        "efficiency": "80 PLUS Bronze"
+                    },
+                    "source": "https://www.corsair.com/eu/en/p/psu/cp-9020277-eu/cx-series-cx550-550-watt-80-plus-bronze-atx-power-supply-eu-cp-9020277-eu",
+                    "priceSource": "https://www.arukereso.hu/tapegyseg-c3158/corsair/cx550-550w-80-plus-bronze-cp-9020277-eu-p1019320963/"
+                },
+                {
+                    "id": "psu-02",
+                    "name": "Corsair RM650e",
+                    "manufacturer": "Corsair",
+                    "price": 31390,
+                    "specifications": {
+                        "powerW": 650,
+                        "formFactor": "ATX",
+                        "model": "CP-9020302-EU"
+                    },
+                    "source": "https://www.corsair.com/ww/cf/explorer/diy-builder/power-supply-units/corsair-rme-series-2025/",
+                    "priceSource": "https://www.arukereso.hu/tapegyseg-c3158/corsair/rme-2025-rm650e-80-plus-gold-650w-cp-9020302-eu-p1174892680/"
+                },
+                {
+                    "id": "psu-03",
+                    "name": "Corsair RM750e",
+                    "manufacturer": "Corsair",
+                    "price": 40590,
+                    "specifications": {
+                        "powerW": 750,
+                        "formFactor": "ATX",
+                        "model": "CP-9020295-EU"
+                    },
+                    "source": "https://www.corsair.com/ww/cf/explorer/diy-builder/power-supply-units/corsair-rme-series-2025/",
+                    "priceSource": "https://www.arukereso.hu/tapegyseg-c3158/corsair/rm750e-2025-750w-cp-9020295-eu-p1169253010/"
+                },
+                {
+                    "id": "psu-04",
+                    "name": "Corsair RM850e",
+                    "manufacturer": "Corsair",
+                    "price": 45990,
+                    "specifications": {
+                        "powerW": 850,
+                        "formFactor": "ATX",
+                        "model": "CP-9020296-EU"
+                    },
+                    "source": "https://www.corsair.com/ww/cf/explorer/diy-builder/power-supply-units/corsair-rme-series-2025/",
+                    "priceSource": "https://www.arukereso.hu/tapegyseg-c3158/corsair/rm850e-2025-850w-cp-9020296-eu-p1169253019/"
+                }
+            ]
+        },
+        {
+            "id": "case",
+            "name": "Számítógépház",
+            "products": [
+                {
+                    "id": "case-01",
+                    "name": "Fractal Design Pop Mini Silent Black Solid",
+                    "manufacturer": "Fractal Design",
+                    "price": 29800,
+                    "specifications": {
+                        "supportedFormFactors": [
+                            "microATX",
+                            "Mini-ITX"
+                        ]
+                    },
+                    "source": "https://www.fractal-design.com/products/cases/pop-series/pop-mini-silent/pop-mini-silent-black-solid/",
+                    "priceSource": "https://www.arukereso.hu/szamitogep-haz-c3085/fractal-design/pop-mini-silent-fd-c-pos1m-01-p826319781/"
+                },
+                {
+                    "id": "case-02",
+                    "name": "Fractal Design Pop Air Black TG",
+                    "manufacturer": "Fractal Design",
+                    "price": 30490,
+                    "specifications": {
+                        "supportedFormFactors": [
+                            "ATX",
+                            "microATX",
+                            "Mini-ITX"
+                        ]
+                    },
+                    "source": "https://www.fractal-design.com/products/cases/pop-series/pop-air/pop-air-black-tg-clear-tint/",
+                    "priceSource": "https://www.arukereso.hu/szamitogep-haz-c3085/fractal-design/pop-air-black-tg-clear-tint-fd-c-poa1a-02-p1175497054/"
+                },
+                {
+                    "id": "case-03",
+                    "name": "Fractal Design Meshify 3 Black TG Light",
+                    "manufacturer": "Fractal Design",
+                    "price": 52460,
+                    "specifications": {
+                        "supportedFormFactors": [
+                            "ATX",
+                            "microATX",
+                            "Mini-ITX"
+                        ]
+                    },
+                    "source": "https://www.fractal-design.com/products/cases/meshify-series/meshify-3/meshify-3-black-solid/",
+                    "priceSource": "https://www.arukereso.hu/szamitogep-haz-c3085/fractal-design/meshify-3-black-tg-light-fd-c-mes3a-02-p1200102835/"
+                },
+                {
+                    "id": "case-04",
+                    "name": "Fractal Design North Charcoal Black Mesh",
+                    "manufacturer": "Fractal Design",
+                    "price": 58790,
+                    "specifications": {
+                        "supportedFormFactors": [
+                            "ATX",
+                            "microATX",
+                            "Mini-ITX"
+                        ]
+                    },
+                    "source": "https://www.fractal-design.com/products/cases/north-series/north/north-charcoal-black/",
+                    "priceSource": "https://www.arukereso.hu/szamitogep-haz-c3085/fractal-design/north-charcoal-fd-c-nor1c-01-p900667929/"
+                }
+            ]
+        },
+        {
+            "id": "cooler",
+            "name": "Processzorhűtő",
+            "products": [
+                {
+                    "id": "cooler-01",
+                    "name": "ARCTIC Freezer 36",
+                    "manufacturer": "ARCTIC",
+                    "price": 7800,
+                    "specifications": {
+                        "coolingType": "Léghűtés",
+                        "supportedSockets": [
+                            "AM4",
+                            "AM5",
+                            "LGA1700"
+                        ],
+                        "heightMm": 159
+                    },
+                    "source": "https://www.arctic.de/en/Freezer-36",
+                    "priceSource": "https://www.arukereso.hu/szamitogep-huto-c3094/arctic/freezer-36-acfre00121a-p1052339968/"
+                },
+                {
+                    "id": "cooler-02",
+                    "name": "Noctua NH-U12S",
+                    "manufacturer": "Noctua",
+                    "price": 22280,
+                    "specifications": {
+                        "coolingType": "Léghűtés",
+                        "supportedSockets": [
+                            "AM4",
+                            "AM5",
+                            "LGA1700"
+                        ],
+                        "heightMm": 158,
+                        "model": "NH-U12S redux"
+                    },
+                    "source": "https://www.noctua.at/en/products/nh-u12s-redux/specifications",
+                    "priceSource": "https://www.arukereso.hu/szamitogep-huto-c3094/noctua/nh-u12s-redux-p649803090/"
+                },
+                {
+                    "id": "cooler-03",
+                    "name": "Thermalright Peerless Assassin 120 SE BLACK",
+                    "manufacturer": "Thermalright",
+                    "price": 16990,
+                    "specifications": {
+                        "coolingType": "Léghűtés",
+                        "supportedSockets": [
+                            "AM4",
+                            "AM5",
+                            "LGA1700",
+                            "LGA1851"
+                        ],
+                        "heightMm": 155
+                    },
+                    "source": "https://www.thermalright.com/product/peerless-assassin-120-se-black/",
+                    "priceSource": "https://www.arukereso.hu/szamitogep-huto-c3094/thermalright/peerless-assassin-120-se-black-p1223227270/"
+                },
+                {
+                    "id": "cooler-04",
+                    "name": "ARCTIC Liquid Freezer III 240",
+                    "manufacturer": "ARCTIC",
+                    "price": 44830,
+                    "specifications": {
+                        "coolingType": "Vízhűtés",
+                        "supportedSockets": [
+                            "AM4",
+                            "AM5",
+                            "LGA1700"
+                        ],
+                        "radiatorMm": 240
+                    },
+                    "source": "https://support.arctic.de/liquid-freezer-iii-240/",
+                    "priceSource": "https://www.arukereso.hu/szamitogep-huto-c3094/arctic/liquid-freezer-iii-240-acfre00134a-p1052338960/"
+                }
+            ]
+        }
+    ],
+    "sourceCheckedAt": "2026-11-28",
+    "priceCheckedAt": "2026-11-28"
+}

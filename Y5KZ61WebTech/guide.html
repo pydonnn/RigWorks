@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="hu">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="A PC-konfigurálás alapjai.">
+        <title>Útmutató | RigWorks</title>
+        <link rel="icon" href="assets/icons/rigworks.svg" type="image/svg+xml">
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/responsive.css">
+        <script src="js/main.js" defer></script>
+        <script src="js/video.js" defer></script>
+    </head>
+    <body>
+        <a class="skip-link" href="#main">Ugrás a tartalomra</a>
+        <header class="site-header">
+            <div class="container header-inner">
+                <a class="brand" href="index.html">
+                    <img
+                        data-artwork="assets/icons/rigworks.svg"
+                        src="assets/icons/rigworks.svg"
+                        alt=""
+                        width="32"
+                        height="32"
+                    >
+                    <span>Rig<span class="accent">Works</span></span>
+                </a>
+                <nav id="site-nav" aria-label="Fő navigáció">
+                    <a href="index.html">Főoldal</a>
+                    <a href="components.html">Alkatrészek</a>
+                    <a href="configurator.html">Konfigurátor</a>
+                    <a href="builds.html">Összeállítások</a>
+                    <a href="guide.html" aria-current="page">Útmutató</a>
+                    <a href="contact.html">Ajánlatkérés</a>
+                </nav>
+                <div class="appearance-settings" role="group" aria-label="Megjelenés">
+                    <button
+                        type="button"
+                        id="theme-toggle"
+                        class="theme-toggle"
+                        aria-label="Váltás világos témára"
+                        title="Váltás világos témára"
+                    >
+                        <svg
+                            class="sun-icon"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.7"
+                            stroke-linecap="round"
+                            aria-hidden="true"
+                        >
+                            <circle cx="12" cy="12" r="4" />
+                            <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M19 5l-1.4 1.4M6.4 17.6L5 19" />
+                        </svg>
+                        <svg
+                            class="moon-icon"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.7"
+                            stroke-linejoin="round"
+                            aria-hidden="true"
+                        >
+                            <path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z" />
+                        </svg>
+                    </button>
+                    <div class="accent-options" role="group" aria-label="Kiemelőszín">
+                        <button
+                            type="button"
+                            class="accent-option"
+                            data-color="#38bdf8"
+                            aria-label="Kék"
+                            title="Kék"
+                            aria-pressed="true"
+                        ></button>
+                        <button
+                            type="button"
+                            class="accent-option"
+                            data-color="#f59e0b"
+                            aria-label="Narancs"
+                            title="Narancs"
+                            aria-pressed="false"
+                        ></button>
+                    </div>
+                </div>
+                <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">
+                    Menü <span aria-hidden="true">☰</span>
+                </button>
+            </div>
+        </header>
+        <main id="main" class="container">
+            <section class="page-intro">
+                <span class="section-label">04 / Útmutató</span>
+                <h1>Segítség a gépépítéshez</h1>
+                <p class="intro-text">Az első számítógéped építenéd? Mutatjuk, mire figyelj.</p>
+            </section>
+            <div class="guide-layout">
+                <article class="panel">
+                    <h2>Az összeállítás lépései</h2>
+                    <ol class="steps">
+                        <li>
+                            <h3>Mire használod majd a géped?</h3>
+                            <p>Gondold át, mennyit szánsz rá, milyen játékokkal játszol és milyen programokat használsz.</p>
+                        </li>
+                        <li>
+                            <h3>Válassz processzort és alaplapot</h3>
+                            <p>Ellenőrizd a foglalatot és a processzor támogatását.</p>
+                        </li>
+                        <li>
+                            <h3>Válassz memóriát és háttértárat</h3>
+                            <p>Figyelj a DDR típusra, a kapacitásra és a háttértár csatlakozására.</p>
+                        </li>
+                        <li>
+                            <h3>Válassz videókártyát és tápegységet</h3>
+                            <p>Ellenőrizd a méreteket, a fogyasztást és a csatlakozókat.</p>
+                        </li>
+                        <li>
+                            <h3>Válassz házat és hűtőt</h3>
+                            <p>Nézd meg hogy minden elfér-e, és jól szellőzik-e a ház.</p>
+                        </li>
+                    </ol>
+                </article>
+                <aside class="panel">
+                    <h2>Mit ellenőriz a RigWorks?</h2>
+                    <p>A processzor és az alaplap foglalatát, a memória típusát, valamint az alaplap és a ház formátumát.</p>
+                    <p class="small-text">A BIOS, a tápegység teljesítménye és a további méretkorlátok külön ellenőrzést igényelnek.</p>
+                    <a href="configurator.html" class="button secondary">Konfigurátor megnyitása</a>
+                </aside>
+            </div>
+            <section class="section panel">
+                <h2>RigWorks működés közben</h2>
+                <p>Nézd meg hogyan állíthatod össze a saját géped!</p>
+                <video
+                    id="guide-video"
+                    class="guide-video"
+                    preload="metadata"
+                    poster="assets/videos/rigworks-guide-poster.jpg"
+                    playsinline
+                    controls
+                    style="margin-top: 1.2rem;"
+                >
+                    <source src="assets/videos/rigworks-guide.mp4" type="video/mp4">
+                    A böngésződ nem támogatja a videólejátszást.
+                </video>
+                <div class="actions video-controls" style="margin-top: 1rem;">
+                    <button class="button secondary" id="video-play" type="button">Lejátszás</button>
+                    <button class="button secondary" id="video-pause" type="button">Szünet</button>
+                    <button class="button secondary" id="video-restart" type="button">Újraindítás</button>
+                    <button
+                        class="button secondary"
+                        id="video-mute"
+                        type="button"
+                        aria-pressed="false"
+                    >Némítás</button>
+                </div>
+                <p id="video-status" class="small-text" role="status"></p>
+            </section>
+        </main>
+        <footer class="site-footer">
+            <div class="container footer-inner">
+                <div>
+                    <a class="brand small" href="index.html">
+                        <img
+                            data-artwork="assets/icons/rigworks.svg"
+                            src="assets/icons/rigworks.svg"
+                            alt=""
+                            width="25"
+                            height="25"
+                        >
+                        <span>Rig<span class="accent">Works</span></span>
+                    </a>
+                    <p>Interaktív PC konfigurátor</p>
+                </div>
+                <div class="footer-meta">
+                    <span>© 2026 RigWorks</span>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>
